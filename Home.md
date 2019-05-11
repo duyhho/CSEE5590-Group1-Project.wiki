@@ -23,14 +23,15 @@ https://youtu.be/4COTRTepHkA
 For our project, we decided to re-create a classic arcade game, Breakout. We chose this project because it combined a lot of what we covered in class this semester - Node, NPM, Angular, Firebase, models, and APIs. Angular is used for the frontend, and Firebase for the backend, though Angular also acts as the connection between the two via the AngularFireModule. The actual game itself is rendered entirely with Canvas. Firebase is used for keeping track of user's scores, and displaying a "high score" board.
 
 ## II. Objective
-
 The objective of this was to create an angular version of the game breakout with an online component. We fleshed out the game as much as possible, including level progress, powerups, different blocks, and a online leader board. As well as UI features such as multiple sound and visual effects, custom animations and live scoreboards. The goal of the game breakout is to destroy all the blocks without without losing all your balls, and progressively gets more difficult as the game progresses. We wanted to bring a more advanced version of the game along with Angular and we believe we succeeded. 
 
 ## III. Approach
-
 The game (without the online component) was built using vanilla JavaScript, we then took that code and ported it to an Angular application. We added level structures, as well as implemented an online leader board using Firebase and the Angular Fire package. Throughout the whole process we ran multiple tests and completed bug fixes for transitions, game functions and extra features.
 
-## VI. Screenshots
+## IV. Conclusion
+
+
+## V. Screenshots
 HTML layout
 
 ![](https://github.com/benamreview/CSEE5590-Group1-Project/blob/master/Documentation/Capture0.JPG)
