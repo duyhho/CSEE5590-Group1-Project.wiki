@@ -24,7 +24,7 @@ For our project, we decided to re-create a classic arcade game, Breakout. We cho
 
 ## II. Objective
 
-The objective of this was to create an angular version of the game breakout with an online component. We fleshed out the game as much as possible, including level progress, powerups, different blocks, and a online leader board. As well as UI features such as multiple sound and visual effects, custom animations and live scoreboards. The goal of the game breakout is to destroy all the blocks without without losing a ball, and progressively gets more difficult as the game progresses. We wanted to bring a more advanced version of the game along with Angular and we believe we succeeded. 
+The objective of this was to create an angular version of the game breakout with an online component. We fleshed out the game as much as possible, including level progress, powerups, different blocks, and a online leader board. As well as UI features such as multiple sound and visual effects, custom animations and live scoreboards. The goal of the game breakout is to destroy all the blocks without without losing all your balls, and progressively gets more difficult as the game progresses. We wanted to bring a more advanced version of the game along with Angular and we believe we succeeded. 
 
 ## III. Approach
 
