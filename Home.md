@@ -20,7 +20,7 @@ https://youtu.be/4COTRTepHkA
 ----------------------------------------------------------------------------------------
 # Breakout
 ## I. Introduction
-
+For our project, we decided to re-create a classic arcade game, Breakout. We chose this project because it combined a lot of what we covered in class this semester - Node, NPM, Angular, Firebase, models, and APIs. Angular is used for the frontend, and Firebase for the backend, though Angular also acts as the connection between the two via the AngularFireModule. The actual game itself is rendered entirely with Canvas. Firebase is used for keeping track of user's scores, and displaying a "high score" board.
 ## II. Objective
 
 ## III. Approach
